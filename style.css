@@ -1,0 +1,459 @@
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 6%;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fff7fb;
+    color: #4a3d45;
+}
+
+/* ==============================
+   TÍTULO
+================================= */
+
+h1 {
+    text-align: center;
+    margin: 10px 0 35px;
+    color: #d66b9c;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+h1::after {
+    content: " ♡";
+    color: #f3a8c7;
+}
+
+/* ==============================
+   PESQUISA E FILTROS
+================================= */
+
+#search {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 20px;
+
+    padding: 15px 20px;
+
+    border: 2px solid #f2c4d8;
+    border-radius: 15px;
+
+    background: white;
+    color: #5a4b53;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+#search:focus {
+    border-color: #dc82aa;
+    box-shadow: 0 0 0 4px rgba(220, 130, 170, 0.12);
+}
+
+body > div:nth-of-type(1) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    margin-bottom: 25px;
+}
+
+body > div:nth-of-type(1) label {
+    font-weight: 600;
+    color: #765c68;
+}
+
+body > div:nth-of-type(1) input {
+    width: 120px;
+    padding: 10px 12px;
+
+    border: 2px solid #f2c4d8;
+    border-radius: 10px;
+
+    background: white;
+    color: #4a3d45;
+
+    outline: none;
+}
+
+body > div:nth-of-type(1) input:focus {
+    border-color: #dc82aa;
+}
+
+/* ==============================
+   BOTÃO DO CARRINHO
+================================= */
+
+body > div:nth-of-type(2) {
+    text-align: center;
+    margin: 15px 0 35px;
+}
+
+body > div:nth-of-type(2) a {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: #e989b2;
+    color: white;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 12px rgba(214, 107, 156, 0.2);
+
+    transition: 0.2s;
+}
+
+body > div:nth-of-type(2) a:hover {
+    background: #d9709e;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   LISTA DE PRODUTOS
+================================= */
+
+#product-list,
+#cart-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==============================
+   CARD DO PRODUTO
+================================= */
+
+.product {
+    background: white;
+
+    border: 2px solid #f7d8e5;
+    border-radius: 22px;
+
+    padding: 20px;
+
+    box-shadow: 0 8px 25px rgba(190, 125, 155, 0.10);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+
+    overflow: hidden;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+
+    border-color: #efb1cb;
+
+    box-shadow: 0 14px 30px rgba(190, 125, 155, 0.18);
+}
+
+/* ==============================
+   IMAGEM
+================================= */
+
+.product img {
+    display: block;
+
+    width: 100%;
+    height: 230px;
+
+    object-fit: contain;
+
+    background: #fff9fc;
+
+    border-radius: 16px;
+
+    margin-bottom: 18px;
+}
+
+/* ==============================
+   TEXTO DO CARD
+================================= */
+
+.product h3 {
+    margin: 5px 0 10px;
+
+    color: #c85f91;
+
+    font-size: 1.25rem;
+
+    text-transform: capitalize;
+}
+
+.product p {
+    margin: 8px 0;
+
+    color: #806d76;
+
+    line-height: 1.5;
+}
+
+.product p strong {
+    display: block;
+
+    margin-top: 12px;
+
+    color: #d45f96;
+
+    font-size: 1.35rem;
+}
+
+/* ==============================
+   ESTRELAS
+================================= */
+
+.rating {
+    margin: 15px 0 8px;
+}
+
+.star {
+    font-size: 25px;
+
+    color: #e5d9de;
+
+    cursor: pointer;
+
+    transition: 0.15s;
+}
+
+.star:hover {
+    color: #f3b3cc;
+    transform: scale(1.15);
+}
+
+.star.filled {
+    color: #f2a5c4;
+}
+
+/* ==============================
+   MÉDIA
+================================= */
+
+.product p span {
+    color: #c86f98;
+    font-weight: 700;
+}
+
+/* ==============================
+   BOTÃO ADICIONAR AO CARRINHO
+================================= */
+
+.product button {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 13px;
+
+    border: none;
+    border-radius: 13px;
+
+    background: #e989b2;
+    color: white;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 12px rgba(214, 107, 156, 0.18);
+
+    transition: 0.2s;
+}
+
+.product button:hover {
+    background: #d9709e;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 16px rgba(214, 107, 156, 0.25);
+}
+
+.product button:active {
+    transform: translateY(0);
+}
+
+/* ==============================
+   CARRINHO
+================================= */
+
+h2 {
+    text-align: center;
+
+    margin: 35px auto 10px;
+
+    color: #c85f91;
+
+    font-size: 1.6rem;
+}
+
+#total-price {
+    color: #d45f96;
+}
+
+
+
+/* ==============================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 5%;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    #product-list,
+    #cart-list {
+        grid-template-columns: 1fr;
+    }
+
+    .product img {
+        height: 250px;
+    }
+
+    body > div:nth-of-type(1) {
+        flex-direction: column;
+    }
+
+    body > div:nth-of-type(1) input {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+/* ==============================
+   BOTÕES DO CARRINHO
+================================= */
+
+.cart-actions {
+    text-align: center;
+    margin: 10px 0 35px;
+}
+
+.back-button {
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    background: #e989b2;
+    color: white;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 12px rgba(214, 107, 156, 0.2);
+
+    transition: 0.2s;
+}
+
+.back-button:hover {
+    background: #d9709e;
+    transform: translateY(-2px);
+}
+
+/* Botão remover */
+
+.remove-button {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 11px;
+
+    border: 2px solid #f0b4cb;
+    border-radius: 13px;
+
+    background: #fff5f9;
+    color: #c85f91;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.remove-button:hover {
+    background: #f8d5e3;
+    color: #a94b78;
+
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   CARRINHO VAZIO
+================================= */
+
+.empty-cart {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    background: white;
+
+    border: 2px solid #f7d8e5;
+    border-radius: 22px;
+
+    padding: 45px 20px;
+
+    box-shadow: 0 8px 25px rgba(190, 125, 155, 0.10);
+}
+
+.empty-cart p {
+    color: #c85f91;
+    font-size: 1.2rem;
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+.empty-cart a {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background: #e989b2;
+    color: white;
+
+    border-radius: 13px;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.empty-cart a:hover {
+    background: #d9709e;
+    transform: translateY(-2px);
+}
